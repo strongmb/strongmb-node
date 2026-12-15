@@ -1,7 +1,7 @@
 {
     "name": "@strongmb/node",
-    "version": "1.0.0",
-    "description": "Official Node.js SDK for the Strongmb API — Nigeria's #1 bill payment platform.",
+    "version": "2.0.0",
+    "description": "Official Node.js SDK for the Strongmb API — Nigeria's bill payment platform.",
     "main": "src/index.js",
     "type": "commonjs",
     "engines": {
